@@ -3,11 +3,9 @@
 ## Chapter 5 - Iteration 3 - Decision-making model of the selection of DT techniques:
 ### Interview-based Study
 
-1. Interview script: [here]
-(https://github.com/rafaelparizi/PHD_repository/blob/fc5b04963d5a5e35ee2b448a68076fa16373ae62/Solution%20design%20and%20validation%20studies/decision-making/Proposta_Roteiro_Entrevista_v5.pdf)
+1. Interview script: [here](https://github.com/rafaelparizi/PHD_repository/blob/fc5b04963d5a5e35ee2b448a68076fa16373ae62/Solution%20design%20and%20validation%20studies/decision-making/Proposta_Roteiro_Entrevista_v5.pdf)
 
-2. Results - Coding: [here]
-(https://github.com/rafaelparizi/PHD_repository/blob/fc5b04963d5a5e35ee2b448a68076fa16373ae62/Solution%20design%20and%20validation%20studies/decision-making/codes_interview.pdf)
+2. Results - Coding: [here](https://github.com/rafaelparizi/PHD_repository/blob/fc5b04963d5a5e35ee2b448a68076fa16373ae62/Solution%20design%20and%20validation%20studies/decision-making/codes_interview.pdf)
 
 ## Chapter 5 - Iteration 3 - Empirical evaluation of Helius:
 ### Step 1 : Interview-based study  
