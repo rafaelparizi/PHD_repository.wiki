@@ -5,7 +5,9 @@
 
 1. Interview script: [here](https://github.com/rafaelparizi/PHD_repository/blob/fc5b04963d5a5e35ee2b448a68076fa16373ae62/Solution%20design%20and%20validation%20studies/decision-making/Proposta_Roteiro_Entrevista_v5.pdf)
 
-2. Results - Coding: [here](https://github.com/rafaelparizi/PHD_repository/blob/fc5b04963d5a5e35ee2b448a68076fa16373ae62/Solution%20design%20and%20validation%20studies/decision-making/codes_interview.pdf)
+2. Interview debriefings: [here](https://github.com/rafaelparizi/PHD_repository/blob/67e384ad7f1e1c0f4d7410c3d21ad4abb0049431/Solution%20design%20and%20validation%20studies/decision-making/debriefing_merged.pdf)
+
+3. Results - Coding: [here](https://github.com/rafaelparizi/PHD_repository/blob/fc5b04963d5a5e35ee2b448a68076fa16373ae62/Solution%20design%20and%20validation%20studies/decision-making/codes_interview.pdf)
 
 ## Chapter 5 - Iteration 3 - Empirical evaluation of Helius:
 ### Step 1 : Interview-based study  
