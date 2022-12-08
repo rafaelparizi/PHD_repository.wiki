@@ -9,6 +9,8 @@
 
 3. Results - Coding: [here](https://github.com/rafaelparizi/PHD_repository/blob/fc5b04963d5a5e35ee2b448a68076fa16373ae62/Solution%20design%20and%20validation%20studies/decision-making/codes_interview.pdf)
 
+4. Coding networking: [here](https://github.com/rafaelparizi/PHD_repository/blob/0a9ba5230dcae7f7dab5253a0a4be0cfabc4d866/Solution%20design%20and%20validation%20studies/decision-making/network.png)
+
 ## Chapter 5 - Iteration 3 - Empirical evaluation of Helius:
 ### Step 1 : Interview-based study  
 
